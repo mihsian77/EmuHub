@@ -1,6 +1,6 @@
-# EmuBox Web
+# EmuBox Web（EmuHub 归档页）
 
-EmuBox 项目的静态展示站点与资源获取页。主项目为 Android 应用 [mihsian77/Emubox](https://github.com/mihsian77/Emubox)（正式签名发布）。
+EmuHub 已归档，本仓库保留为 EmuBox 的备用下载站。主项目为 Android 应用 [mihsian77/Emubox](https://github.com/mihsian77/Emubox)（正式签名发布）。
 
 - **在线访问**：https://mihsian77.github.io/EmuHub/
 - **站点定位**：提供 EmuBox 的项目介绍、功能说明与常用资源获取入口；Android 应用不可用时，可经本站获取最新 APK 与常用驱动/组件。
